@@ -4,14 +4,14 @@ public class Main {
     public static void main(String[] args) {
 
         int clientAccount = 100;
-        int rechargeAmount = 200;
+        int rechargeAmount = 300;
         int minRechargeAmountForBonus = 1000;
         int costOfOneBonus = 100;
         int bonusAmount;
 
         if (rechargeAmount > minRechargeAmountForBonus) {
 
-            bonusAmount = (rechargeAmount - minRechargeAmountForBonus) / costOfOneBonus;
+            bonusAmount = rechargeAmount / costOfOneBonus;
             clientAccount += rechargeAmount + bonusAmount;
 
         } else {
